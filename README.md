@@ -1,18 +1,17 @@
-# Eksperimen SML - Telco Customer Churn
+﻿# Eksperimen SML - Fiki Antadinata
 
-Repository untuk kriteria 1 submission **Membangun Sistem Machine Learning** (Dicoding).
+Repository kriteria 1 submission **Membangun Sistem Machine Learning** (Dicoding).
 
 ## Struktur
 
 ```text
-Eksperimen_SML_Fiki/
+Eksperimen_SML_Fiki_Antadinata/
 ├── Telco-Customer-Churn_raw.csv
 └── preprocessing/
-    ├── Eksperimen_Fiki.ipynb
+    ├── Eksperimen_Fiki_Antadinata.ipynb
     └── Telco-Customer-Churn_preprocessing.csv
 ```
 
-## Cara menjalankan notebook
+## Cara menjalankan
 
-1. Buka `preprocessing/Eksperimen_Fiki.ipynb`
-2. Jalankan semua cell secara berurutan
+Buka notebook dan jalankan semua cell berurutan.
